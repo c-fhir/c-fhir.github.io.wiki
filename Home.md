@@ -18,3 +18,5 @@ The goal of the c-FHIR initiative is to investigate and promote the use of the F
 * FHIR Profile Authoring http://wiki.hl7.org/index.php?title=FHIR_Spreadsheet_Profile_Authoring
 * FHIR SVN http://gforge.hl7.org/gf/project/fhir/scmsvn/?action=browse&path=%2Ftrunk%2F
 * ClinFHIR: http://clinfhir.com/#
+* Diagnostic Report Profiles: http://hl7-fhir.github.io/diagnosticreport-profiles.html
+* Lipid Profile: http://hl7-fhir.github.io/lipidprofile.html
