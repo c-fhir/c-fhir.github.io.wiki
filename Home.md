@@ -21,6 +21,7 @@ The goal of the c-FHIR initiative is to investigate and promote the use of the F
 * ClinFHIR: http://clinfhir.com/#
 * HSPC FHIR Profiles: http://www.fhir.org/guides/hspc/index.html
 * Structured Cancer Reporting: http://fhir.hl7.org.au/fhir/rcpa/index.html
+  * FHIR-Impl: https://github.com/hl7au/fhir-impl
 * Diagnostic Report Profiles: http://hl7-fhir.github.io/diagnosticreport-profiles.html
 * Lipid Profile: http://hl7-fhir.github.io/lipidprofile.html
 * http://gforge.hl7.org/gf/project/fhir/scmsvn/?action=browse&path=%2Ftrunk%2Fbuild%2Fsource%2Fdiagnosticreport%2F
