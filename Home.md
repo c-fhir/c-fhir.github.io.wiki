@@ -9,7 +9,7 @@ The goal of the c-FHIR initiative is to investigate and promote the use of the F
 * JPL
 * The Mayo Clinic Cancer Registry
 * MCSS
-* FCFS
+* FCDS
 
 ## JPL Collaborations
 * JPL Ontologies and CDEs
